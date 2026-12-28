@@ -16,7 +16,6 @@ A Windows trainer for single-player games on the **English Steam build of Patric
 2. Run `P3Trainer.exe` before loading a save. Select **简体中文**, **English** or **Deutsch** in the upper right. Review the switches. They save immediately.
 3. Start Patrician III through Steam and enter a single-player session. After editing a number, press **Enter** or click **Apply values**. Resume play to let changes take effect.
 
-Version 2.1 adds English and German to the panel. On first launch it follows the Windows display language, with English as the fallback. Your selection is saved in `P3Trainer.ini`. You can switch languages without losing pending edits.
 
 ## What you can change
 
