@@ -1,0 +1,23 @@
+# Local build products and editor state
+build/
+.vs/
+.vscode/
+__pycache__/
+*.pyc
+*.obj
+*.lib
+*.exe
+*.dll
+*.asi
+*.pdb
+*.ico
+*.tmp
+*.log
+
+# Local settings, save files and game data
+/P3Trainer.ini
+/Save/
+/Win32/
+*.pat
+*.pst
+*.cpr
