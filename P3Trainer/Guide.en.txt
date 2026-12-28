@@ -1,0 +1,125 @@
+﻿Patrician III – Single-player trainer 2.1
+Windows • English Steam build
+
+Before loading a save
+  Make a separate save. The supplied settings enable 20 of 21 features.
+  Only Lock goods is off. Cash, weapons, crews and construction can change
+  as soon as the simulation runs, even when the panel is closed.
+
+  1. Close the game and the trainer. Extract the release ZIP into the folder
+     containing Patrician3.exe. Keep the Win32 subfolder. When upgrading,
+     keep your existing P3Trainer.ini to preserve your settings.
+  2. Run P3Trainer.exe. Choose English, Deutsch or 简体中文 at the top right.
+     Check the switches before loading a game. To start with no changes,
+     click Disable all and then enable only the features you want.
+  3. Start the game in Steam and play in single-player mode. If the game
+     is paused or in the background, return to it and let time advance.
+
+  The panel follows the Windows display language on first use. English
+  is the fallback. Selecting a language saves it in P3Trainer.ini under
+  [Panel]. Switching languages keeps pending edits without applying them.
+  The language setting changes only the panel. The plugin still targets
+  the English Steam build and stays inactive in multiplayer.
+
+Controls
+  Switches save immediately. Click a number to see its range and a hint.
+  Press Enter or click Apply values to save. Esc restores the current field.
+  An invalid field has a red border. Correct it before applying the values.
+  Defaults fills in all 14 original numbers. Click Apply values to save
+  them. This leaves the switches unchanged.
+  Enabling a feature applies the numbers in that row. Enable all applies
+  the entire set. The settings remain active after the panel closes.
+
+  Field                         Range                Default
+  Cash                          0–999,999,999        5,000,000 gold
+  Map speed bonus               0–1,000              +100%
+  Battle acceleration bonus     0–1,000              +100%
+  Battle top speed bonus        0–1,000              +50%
+  Reload speed bonus            0–1,000              +100%
+  Ship sight range              1–100                2×
+  Storage capacity              1–3,000              1,000×
+  Stock per weapon type         0–9,999              200
+  Production                    1–100                10×
+  Town guard damage bonus       0–1,000              +100%
+  Harbor gun range bonus        0–1,000              +100%
+  Harbor gun damage bonus       0–1,000              +100%
+  Tower range bonus             0–1,000              +100%
+  Tower damage bonus            0–1,000              +100%
+
+  Enter bonuses without a plus or percent sign. 0 keeps the base value,
+  50 gives 1.5 times the base value and 100 doubles it. A multiplier of 1
+  keeps the original value. Sight accepts up to two decimal places, such
+  as 1.25. The other fields take whole numbers.
+
+Player and fleet
+  Lock cash fixes your balance at the chosen amount, even if you had more.
+  Setting it to 0 removes all cash.
+  Max reputation uses the highest local and global score in reputation
+  checks. Wealth, guild membership and other eligibility rules still apply.
+  Invincible ships protects your active ships and crews against damage
+  and boarding losses. Shipyard work and departure rules still apply.
+  Full crews fills each active ship to its normal crew limit. It does not
+  hire captains. Extra sailors draw wages, take space and stay when disabled.
+  Crew morale keeps morale at maximum for your ships and convoys.
+  Larger holds multiplies the original capacity by 100. Crew and equipment
+  still take space. Unload excess cargo before turning this off or the
+  ship may be unable to leave port. Re-enable it if needed to unload.
+  Map speed affects travel and estimated arrival. The slowest ship sets
+  convoy speed. Set the destination again to refresh a route immediately.
+  Battle speed has separate acceleration and top speed bonuses. Wind, sails
+  and the captain still matter. It is independent of map speed.
+  Ship weapons speeds up reloading on each broadside separately. A bonus
+  of 100 halves reload time. Damage and range are unchanged.
+  Ship sight extends detection on the map. Convoys use the flagship.
+  Each scout can still track only two targets. Combat range is unchanged.
+
+Towns and trading offices
+  Storage capacity scales the space in your trading offices and warehouses.
+  A trading office normally holds 500 barrels. Each warehouse adds 2,000.
+  Reducing the multiplier keeps the stock and can result in excess rent.
+  Lock goods sets each of 20 goods to exactly 1,000 trading units in every
+  office. It replenishes withdrawals and reduces stock above the target.
+  These goods take 92,000 barrels per office. Leave this off if you want
+  to manage your inventory or track actual production.
+  Lock weapons sets each of 11 weapon types to the chosen amount in every
+  office. 0 clears stored weapons. Weapons already on ships are unaffected.
+  No storage rent waives future rent on excess stock. It does not refund
+  earlier charges or remove other maintenance costs.
+  Instant construction completes your approved offices, businesses, houses
+  and warehouses, including queued projects. Materials and payment are
+  still required. Public works and shipbuilding follow normal rules.
+  Production increases output, byproducts and raw material use together.
+  Shortages of workers or materials still limit production. High output
+  may exceed the daily statistics display limit.
+  Demolish others’ buildings works on houses and businesses belonging to a
+  town or another merchant. Reselect the building, click Demolish building
+  and confirm with Yes. Siege and auction restrictions still apply.
+  Demolition cannot be reversed by turning off the switch.
+  Deciding vote makes a vote you cast decide a town or League proposal
+  or an Alderman election. Abstentions and meetings you skip follow
+  normal rules. Meeting end times do not change.
+
+Mayor only
+  These three features apply in towns where you are the current mayor.
+  Town guards increases the damage defenders deal to siege forces.
+  Harbor guns changes port gun range and damage independently of ship guns.
+  Defense towers changes range and damage for land defenses. Greater range
+  lets more intact towers support a gate. To boost damage alone, enter 0
+  for range. Each pair of fields shares one switch.
+
+Status and removal
+  The panel reports your first ship’s crew, towns you govern, completed
+  projects, votes and storage use in your first office. Last single-player
+  data means the simulation has stopped updating. Resume play to refresh it.
+  If the plugin is missing, check Win32\P3Trainer.asi. If the panel reports
+  a conflict, check the game build and other plugins. The plugin checks
+  the game version and 125 code locations before activating.
+  If settings cannot be saved, check write access to P3Trainer.ini.
+
+  The trainer does not edit save files directly. Saving in the game records
+  changes to cash, inventories, crews, construction and battle outcomes.
+  Disabling features stops future changes. Load an earlier save to undo
+  changes that have already taken effect.
+  To uninstall, exit both programs and remove only P3Trainer.exe,
+  P3Trainer.ini, Win32\P3Trainer.asi and the P3Trainer folder.
+  Leave the rest of Win32 and your saved games in place.

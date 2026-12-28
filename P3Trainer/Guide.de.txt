@@ -1,0 +1,144 @@
+﻿Patrician III – Einzelspieler-Trainer 2.1
+Windows • Englische Steam-Version
+
+Vor dem Laden eines Spielstands
+  Lege einen separaten Spielstand an. In der mitgelieferten Konfiguration
+  sind 20 von 21 Funktionen aktiv. Nur „Warenvorrat fixieren“ ist aus.
+  Bargeld, Waffen, Besatzung und Baufortschritt können sich schon beim
+  ersten Spielschritt ändern, auch wenn das Trainerfenster geschlossen ist.
+
+  1. Beende Spiel und Trainer. Entpacke das Release-Archiv in den Ordner
+     mit Patrician3.exe. Behalte den Unterordner Win32 bei. Überschreibe
+     bei einem Update deine bisherige P3Trainer.ini nur, wenn du die
+     mitgelieferten Einstellungen übernehmen möchtest.
+  2. Starte P3Trainer.exe. Wähle oben rechts Deutsch, English oder 简体中文.
+     Prüfe die Schalter, bevor du einen Spielstand lädst. Mit „Alle aus“
+     kannst du zuerst alles abschalten und dann einzelne Funktionen wählen.
+  3. Starte das Spiel über Steam und öffne eine Einzelspielerpartie. Falls
+     das Spiel pausiert oder im Hintergrund ist, wechsle zurück ins Spiel
+     und lass die Zeit weiterlaufen.
+
+  Beim ersten Start folgt der Trainer der Windows-Anzeigesprache. Für andere
+  Sprachen als Deutsch und Chinesisch verwendet er Englisch. Die Auswahl
+  wird in P3Trainer.ini unter [Panel] gespeichert. Beim Sprachwechsel bleiben
+  offene Eingaben erhalten, ohne dass sie übernommen werden.
+  Die Sprachwahl betrifft nur den Trainer. Das Plugin ist für die englische
+  Steam-Version ausgelegt. Eine deutsche Spielversion wurde nicht geprüft.
+  Im Mehrspielermodus bleibt der Trainer inaktiv.
+
+Bedienung
+  Schalter werden sofort gespeichert. Klicke auf ein Zahlenfeld, um den
+  gültigen Bereich und einen Hinweis zu sehen. Drücke die Eingabetaste
+  oder klicke auf „Übernehmen“. Esc stellt den letzten gespeicherten Wert
+  im aktuellen Feld wieder her. Korrigiere rot umrandete Felder vor dem
+  Speichern. „Standardwerte“ füllt alle 14 Felder mit den Vorgabewerten.
+  Speichere sie mit „Übernehmen“. Die Schalter bleiben dabei unverändert.
+  Wenn du eine Funktion einschaltest, werden die Werte ihrer Zeile übernommen.
+  „Alle an“ übernimmt alle Eingaben. Die Einstellungen gelten auch nach dem
+  Schließen des Fensters.
+
+  Feld                              Bereich             Standardwert
+  Bargeld                           0–999.999.999       5.000.000 Gold
+  Reisegeschwindigkeit              0–1.000             +100 %
+  Beschleunigung im Gefecht         0–1.000             +100 %
+  Höchsttempo im Gefecht            0–1.000             +50 %
+  Ladetempo der Schiffswaffen       0–1.000             +100 %
+  Sichtweite der Schiffe            1–100               2×
+  Lagerkapazität                    1–3.000             1.000×
+  Lagervorrat je Waffenart          0–9.999             200 Stück
+  Produktion                        1–100               10×
+  Schaden der Stadtwache            0–1.000             +100 %
+  Reichweite der Hafenkanonen       0–1.000             +100 %
+  Schaden der Hafenkanonen          0–1.000             +100 %
+  Reichweite der Wehrtürme          0–1.000             +100 %
+  Schaden der Wehrtürme             0–1.000             +100 %
+
+  Gib Boni ohne Plus- und Prozentzeichen ein. 0 belässt den ursprünglichen
+  Wert, 50 erhöht ihn um die Hälfte und 100 verdoppelt ihn. Bei Faktoren
+  entspricht 1 dem ursprünglichen Wert. Nur die Sichtweite erlaubt bis zu
+  zwei Nachkommastellen. 1,25 und 1.25 sind beide gültig. Die INI-Datei
+  verwendet immer einen Punkt als Dezimaltrennzeichen.
+
+Spieler und Flotte
+  Bargeld fixieren hält den gewählten Betrag, auch wenn das Guthaben zuvor
+  höher war. Mit 0 verlierst du dein gesamtes Bargeld.
+  Höchstes Ansehen setzt bei Prüfungen das örtliche und weltweite Ansehen
+  auf den Höchstwert. Vermögen und Gildenmitgliedschaft zählen weiterhin.
+  Unverwundbare Schiffe schützt deine aktiven Schiffe und Seeleute vor
+  Schäden und Enterverlusten. Die Regeln für Werft und Abfahrt gelten weiter.
+  Volle Besatzung füllt jedes aktive Schiff bis zur üblichen Obergrenze auf.
+  Kapitäne werden nicht angeheuert. Zusätzliche Seeleute erhalten Lohn,
+  belegen Platz und bleiben nach dem Abschalten an Bord.
+  Moral der Besatzung hält die Moral deiner Schiffe und Konvois am Maximum.
+  Mehr Laderaum verhundertfacht die ursprüngliche Kapazität. Besatzung und
+  Ausrüstung benötigen weiterhin Platz. Entlade überschüssige Fracht vor dem
+  Abschalten, sonst kann die Abfahrt scheitern. Schalte die Funktion bei
+  Bedarf zum Entladen wieder ein.
+  Reisegeschwindigkeit verändert Fahrt und Ankunftszeit auf der Seekarte.
+  Das langsamste Schiff bestimmt das Tempo des Konvois. Wähle den Zielhafen
+  erneut, um die Route sofort zu aktualisieren.
+  Seeschlacht regelt Beschleunigung und Höchsttempo getrennt. Wind, Segel
+  und Kapitän wirken weiterhin. Die Reisegeschwindigkeit bleibt unabhängig.
+  Schiffswaffen verkürzt die Ladezeit jeder Breitseite getrennt. Bei 100
+  halbiert sich die Ladezeit. Schaden und Reichweite bleiben gleich.
+  Sichtweite vergrößert den Suchradius auf der Seekarte. Im Konvoi zählt
+  das Flaggschiff. Die Grenze von zwei Zielen je Aufklärer und die
+  Reichweite im Gefecht bleiben unverändert.
+
+Städte und Kontore
+  Lagerkapazität vergrößert den Platz in deinen Kontoren und Lagern.
+  Ein Kontor fasst normalerweise 500 Fass, jedes Lager weitere 2.000 Fass.
+  Bei einer Verkleinerung bleiben die Waren erhalten. Es kann Miete anfallen.
+  Warenvorrat fixieren hält in jedem Kontor genau 1.000 Handelseinheiten
+  jeder der 20 Warenarten. Entnommene Waren werden ersetzt, höhere Bestände
+  reduziert. Die Waren belegen zusammen 92.000 Fass je Kontor. Lass die
+  Funktion aus, wenn du Bestände und Produktion selbst verwalten möchtest.
+  Waffenvorrat fixieren setzt in jedem Kontor den Bestand aller 11 Waffenarten
+  auf die gewählte Menge pro Art. 0 entfernt alle eingelagerten Waffen.
+  Waffen an Bord sind davon ausgenommen.
+  Keine Lagermiete erlässt künftige Miete für Überbestände. Frühere Kosten
+  werden nicht erstattet. Andere Unterhaltskosten bleiben bestehen.
+  Sofortbau schließt genehmigte eigene Kontore, Betriebe, Wohnhäuser und
+  Lager einschließlich wartender Bauaufträge ab. Material und Geld sind
+  weiterhin nötig. Öffentliche Bauten und Schiffbau bleiben unverändert.
+  Produktion erhöht Ertrag, Nebenprodukte und Rohstoffverbrauch gemeinsam.
+  Fehlende Arbeitskräfte oder Rohstoffe begrenzen die Produktion. Sehr hohe
+  Erträge können die Anzeigegrenze der Tagesstatistik überschreiten.
+  Fremde Gebäude abreißen gilt für Wohnhäuser und Betriebe der Stadt oder
+  anderer Händler. Wähle das Gebäude erneut, klicke auf „Demolish building“
+  und bestätige mit „Yes“. Einschränkungen bei Auktionen und Belagerungen
+  gelten weiterhin. Abschalten macht den Abriss nicht rückgängig.
+  Entscheidende Stimme lässt deine abgegebene Stimme bei Stadt- und
+  Hansebeschlüssen sowie bei der Eldermannwahl entscheiden. Enthältst du
+  dich oder bleibst du fern, gelten die normalen Regeln. Der Zeitpunkt
+  der Auszählung bleibt gleich.
+
+Nur als Bürgermeister
+  Diese drei Funktionen gelten nur in Städten, in denen du gerade
+  Bürgermeister bist. Ein Kontor allein reicht dafür nicht aus.
+  Stadtwache erhöht den Schaden der Verteidiger gegen Belagerer.
+  Hafenkanonen regelt Reichweite und Schaden der Hafengeschütze getrennt
+  von den Schiffswaffen.
+  Wehrtürme beeinflusst Reichweite und Schaden der Landverteidigung. Eine
+  größere Reichweite lässt mehr intakte Türme ein Stadttor unterstützen.
+  Soll nur der Schaden steigen, gib bei der Reichweite 0 ein. Beide Werte
+  einer Zeile verwenden denselben Schalter.
+
+Status und Deinstallation
+  Der Trainer zeigt die Besatzung des ersten Schiffs, die von dir regierten
+  Städte, fertige Bauprojekte, Abstimmungen und das Lager im ersten Kontor.
+  Bei „Letzte Einzelspielerdaten“ steht die Simulation still. Setze das
+  Spiel fort, damit die Anzeige wieder aktualisiert wird.
+  Fehlt das Plugin, prüfe Win32\P3Trainer.asi. Bei einem Konflikt prüfe
+  die Spielversion und andere Plugins. Vor dem Start überprüft das Plugin
+  die Spielversion und 125 Stellen im Programmcode.
+  Falls das Speichern scheitert, prüfe die Schreibrechte für P3Trainer.ini.
+
+  Der Trainer bearbeitet keine Spielstanddateien direkt. Beim Speichern
+  übernimmt das Spiel Änderungen an Bargeld, Vorräten, Besatzung und
+  Gebäuden sowie Kampfergebnisse. Abschalten verhindert weitere Änderungen.
+  Lade einen früheren Spielstand, um bereits erfolgte Änderungen rückgängig
+  zu machen.
+  Beende zur Deinstallation Spiel und Trainer. Entferne nur P3Trainer.exe,
+  P3Trainer.ini, Win32\P3Trainer.asi und den Ordner P3Trainer. Behalte die
+  übrigen Dateien im Ordner Win32 und die Spielstände.
